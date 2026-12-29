@@ -44,9 +44,9 @@
 
   /* ---------- CLOSE BUTTON ---------- */
   .close-btn {
-    position: fixed;
-    top: 14px;
-    right: 14px;
+    position: absolute;
+    top: 12px;
+    right: 12px;
     width: 38px;
     height: 38px;
     border-radius: 50%;
@@ -72,8 +72,9 @@
 
   /* ---------- COMPACT PROFESSIONAL HEADER ---------- */
   .header {
+    position: relative;
     text-align: center;
-    padding: 22px 20px;
+    padding: 58px 20px 22px;
     background:
       radial-gradient(circle at top, rgba(96, 165, 250, 0.18), transparent 72%),
       linear-gradient(145deg, #16233a, #0e1728);
@@ -258,6 +259,24 @@
     margin-bottom: 10px;
   }
 
+  .policy-links {
+    padding-left: 20px;
+    margin: 8px 0 12px;
+  }
+
+  .policy-links li {
+    margin: 5px 0;
+  }
+
+  .policy-links a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  .policy-links a:hover {
+    text-decoration: underline;
+  }
+
   .section-content ul {
     padding-left: 20px;
     margin: 8px 0 12px;
@@ -326,6 +345,9 @@
     color: transparent;
   }
 
+  .support-email { color: #7dd3fc; text-decoration: underline; text-decoration-color: rgba(125, 211, 252, 0.55); text-underline-offset: 3px; overflow-wrap: anywhere; }
+  .support-email:hover { color: #fcd34d; }
+
   .footer-copyright {
     font-size: 11.5px;
     color: #64748b;
@@ -358,20 +380,167 @@
 
   @media (max-width: 600px) {
     body { padding: 12px; }
-    .header { padding: 18px 14px; border-radius: 16px; }
+    .header { padding: 52px 14px 18px; border-radius: 16px; }
     .close-btn { width: 34px; height: 34px; top: 10px; right: 10px; font-size: 16px; }
     .section-header { padding: 13px 14px; font-size: 14px; }
     .section-inner { padding: 0 14px; font-size: 13.5px; }
   }
+
+  /* ---------- COLORFUL, POLISHED FINISH ---------- */
+  :root {
+    --accent: #7dd3fc;
+    --gold: #fbbf24;
+    --border: rgba(148, 163, 184, 0.22);
+  }
+
+  body {
+    background:
+      radial-gradient(ellipse at 8% 8%, rgba(59, 130, 246, 0.24), transparent 34%),
+      radial-gradient(ellipse at 92% 22%, rgba(168, 85, 247, 0.19), transparent 32%),
+      radial-gradient(ellipse at 50% 78%, rgba(20, 184, 166, 0.12), transparent 38%),
+      linear-gradient(145deg, #080f20 0%, #11152c 48%, #0b1728 100%);
+    background-attachment: fixed;
+  }
+
+  .header {
+    position: relative;
+    background:
+      radial-gradient(circle at 12% 0%, rgba(34, 211, 238, 0.22), transparent 42%),
+      radial-gradient(circle at 100% 100%, rgba(168, 85, 247, 0.22), transparent 48%),
+      linear-gradient(135deg, #172b50, #241d46 58%, #102b3b);
+    border: 1px solid rgba(125, 211, 252, 0.36);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35), 0 0 28px rgba(59, 130, 246, 0.10);
+  }
+
+  .devotional {
+    background: linear-gradient(90deg, #fbbf24, #fde68a, #fb7185);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .game-title {
+    background: linear-gradient(90deg, #ffffff 0%, #7dd3fc 35%, #c4b5fd 70%, #ffffff 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+  }
+
+  .brand-name {
+    color: #67e8f9;
+  }
+
+  .subtitle {
+    color: #fde68a;
+    background: linear-gradient(100deg, rgba(245, 158, 11, 0.16), rgba(236, 72, 153, 0.12));
+    border-color: rgba(251, 191, 36, 0.38);
+  }
+
+  .notice {
+    background: linear-gradient(110deg, rgba(14, 116, 144, 0.22), rgba(79, 70, 229, 0.18), rgba(147, 51, 234, 0.13));
+    border: 1px solid rgba(103, 232, 249, 0.25);
+    border-left: 4px solid #22d3ee;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.16);
+  }
+
+  .btn {
+    background: linear-gradient(135deg, rgba(30, 64, 110, 0.88), rgba(55, 48, 110, 0.88));
+    border-color: rgba(129, 140, 248, 0.30);
+  }
+
+  .btn:hover {
+    background: linear-gradient(135deg, rgba(8, 145, 178, 0.40), rgba(124, 58, 237, 0.35));
+    border-color: #67e8f9;
+    transform: translateY(-1px);
+  }
+
+  .section {
+    background: linear-gradient(115deg, rgba(20, 31, 54, 0.98), rgba(24, 28, 58, 0.96));
+    border-color: rgba(148, 163, 184, 0.19);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.14);
+  }
+
+  .section:nth-child(4n) { border-left: 3px solid #38bdf8; }
+  .section:nth-child(4n + 1) { border-left: 3px solid #a78bfa; }
+  .section:nth-child(4n + 2) { border-left: 3px solid #2dd4bf; }
+  .section:nth-child(4n + 3) { border-left: 3px solid #fbbf24; }
+
+  .section:hover {
+    border-top-color: rgba(125, 211, 252, 0.42);
+    border-right-color: rgba(125, 211, 252, 0.42);
+    border-bottom-color: rgba(125, 211, 252, 0.42);
+    box-shadow: 0 9px 24px rgba(0, 0, 0, 0.22), 0 0 16px rgba(59, 130, 246, 0.08);
+  }
+
+  .section-header:hover {
+    background: linear-gradient(90deg, rgba(14, 165, 233, 0.10), rgba(139, 92, 246, 0.10));
+  }
+
+  .arrow { color: #67e8f9; }
+
+  .section-content a {
+    color: #7dd3fc;
+    text-decoration: underline;
+    text-decoration-color: rgba(125, 211, 252, 0.35);
+    text-underline-offset: 3px;
+  }
+
+  .footer-line {
+    width: 92px;
+    height: 4px;
+    background: linear-gradient(90deg, #22d3ee, #818cf8, #f472b6, #fbbf24);
+  }
+
+  .footer-game {
+    background: linear-gradient(90deg, #ffffff, #7dd3fc, #c4b5fd);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .footer-developer {
+    background: linear-gradient(90deg, #fbbf24, #f9a8d4, #7dd3fc);
+    -webkit-background-clip: text;
+    background-clip: text;
+  }
+
+  .top-btn {
+    background: linear-gradient(135deg, #67e8f9, #a78bfa);
+    color: #10152b;
+    border-color: rgba(255, 255, 255, 0.42);
+  }
+
+  .close-btn {
+    background: linear-gradient(135deg, rgba(30, 64, 110, 0.96), rgba(91, 33, 182, 0.92));
+    border-color: rgba(125, 211, 252, 0.32);
+  }
+
+  .date {
+    line-height: 1.5;
+  }
+
+  @media (max-width: 600px) {
+    .header-meta-row { gap: 8px; }
+    .date { display: block; width: 100%; }
+    .actions { gap: 7px; }
+    .btn { padding: 10px 8px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+  }
+
 </style>
 </head>
 <body>
 
-<button class="close-btn" onclick="goBack()" aria-label="Close">✕</button>
-
 <div class="container">
   <!-- COMPACT HEADER -->
   <header class="header">
+    <button class="close-btn" type="button" onclick="goBack()" aria-label="Close privacy policy">✕</button>
     <div class="devotional">|| राम ||</div>
     <div class="header-brand-row">
       <svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true">
@@ -389,208 +558,95 @@
 
   <!-- INTRO -->
   <div class="notice">
-    Your privacy matters to us. This Privacy Policy explains how <strong>Arrow Puzzle : TJ Games</strong>
-    (developed by <strong>Tomar Ji Games</strong>) handles information, integrates third-party advertising
-    in accordance with <strong>Google Play Developer Policies</strong>, and gives you full control over your data.
+    This Privacy Policy explains how <strong>Arrow Puzzle : TJ Games</strong>, developed by
+    <strong>Tomar Ji Games</strong>, handles information when you use the game.
   </div>
 
   <!-- CONTROLS -->
   <div class="actions">
-    <button class="btn" onclick="openAll()">Expand All</button>
-    <button class="btn" onclick="closeAll()">Collapse All</button>
+    <button class="btn" type="button" onclick="openAll()">Expand All</button>
+    <button class="btn" type="button" onclick="closeAll()">Collapse All</button>
   </div>
 
-  <!-- 1 -->
   <div class="section open">
-    <button class="section-header" onclick="toggleSection(this)">
-      <span>1. About the App</span>
-      <span class="arrow">⌄</span>
+    <button class="section-header" type="button" aria-expanded="true" onclick="toggleSection(this)">
+      <span>1. About the App</span><span class="arrow">⌄</span>
     </button>
     <div class="section-content"><div class="section-inner">
-      <p>Arrow Puzzle : TJ Games is a casual puzzle game featuring arrow-based challenges, progressive levels, daily challenges, and customizable visual themes.</p>
-      <p>No account registration is required, and we do not ask for your name, phone number, email address, or physical address to play.</p>
+      <p>Arrow Puzzle : TJ Games is a casual puzzle game with arrow challenges, levels, daily challenges, and customisable themes. No account is required to play.</p>
     </div></div>
   </div>
 
-  <!-- 2 -->
-  <div class="section open">
-    <button class="section-header" onclick="toggleSection(this)">
-      <span>2. Information We May Collect (Data Safety Disclosure)</span>
-      <span class="arrow">⌄</span>
+  <div class="section">
+    <button class="section-header" type="button" aria-expanded="false" onclick="toggleSection(this)">
+      <span>2. Information and Advertising</span><span class="arrow">⌄</span>
     </button>
     <div class="section-content"><div class="section-inner">
-      <p>We do not directly collect or store personally identifiable information on our own servers. However, integrated third-party SDKs (such as Google AdMob) may automatically collect limited data depending on your device settings and consent status:</p>
-      <ul>
-        <li><strong>App activity &amp; interactions:</strong> Ad impressions, clicks, and basic interaction events</li>
-        <li><strong>Device or other IDs:</strong> Google Advertising ID (AAID), device model, OS version, and app version</li>
-        <li><strong>Approximate location:</strong> Coarse location inferred from IP address (we do <strong>not</strong> collect precise GPS location)</li>
-        <li><strong>Diagnostics &amp; performance:</strong> Crash logs, stability reports, and fraud-prevention signals</li>
-      </ul>
-      <p>All data transmitted by Google AdMob is encrypted in transit using HTTPS/TLS.</p>
-    </div></div>
-  </div>
-
-  <!-- 3 -->
-  <div class="section open">
-    <button class="section-header" onclick="toggleSection(this)">
-      <span>3. Advertising (Google AdMob)</span>
-      <span class="arrow">⌄</span>
-    </button>
-    <div class="section-content"><div class="section-inner">
-      <p>To keep the game free to play, we use <strong>Google AdMob</strong> to serve advertisements:</p>
-      <h3>Banner Ads</h3>
-      <p>Non-intrusive banner advertisements may appear in designated areas of the screen.</p>
-      <h3>Interstitial Ads</h3>
-      <p>Full-screen ads may appear occasionally at natural breaks, such as after clearing levels or extended play sessions.</p>
-      <h3>Rewarded Ads</h3>
-      <p>Optional ads you may choose to watch in exchange for in-game benefits (such as Revive, Hints, Erasers, Themes, or Level Skips).</p>
-      <p>For more details on how Google handles advertising data, please review:</p>
-      <ul>
+      <p>The game does not ask you to submit personal details to play. Third-party services such as Google AdMob may process information such as advertising IDs, device and app details, ad interactions, approximate location derived from IP address, and diagnostic data, depending on your settings and applicable consent requirements.</p>
+      <p>We use Google AdMob to display banner, interstitial, and optional rewarded ads. Please review Google's documentation for information about advertising, data handling, and applicable requirements:</p>
+      <ul class="policy-links">
         <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
         <li><a href="https://admob.google.com/" target="_blank" rel="noopener noreferrer">Google AdMob</a></li>
-        <li><a href="https://support.google.com/admob/" target="_blank" rel="noopener noreferrer">AdMob Help Center</a></li>
+        <li><a href="https://support.google.com/admob/" target="_blank" rel="noopener noreferrer">AdMob Help Centre</a></li>
+        <li><a href="https://support.google.com/admob/answer/6128543?hl=en" target="_blank" rel="noopener noreferrer">AdMob Policies</a></li>
+        <li><a href="https://play.google.com/about/developer-content-policy/" target="_blank" rel="noopener noreferrer">Google Play Developer Policies</a></li>
       </ul>
     </div></div>
   </div>
 
-  <!-- 4 -->
-  <div class="section open">
-    <button class="section-header" onclick="toggleSection(this)">
-      <span>4. How Information Is Used</span>
-      <span class="arrow">⌄</span>
+  <div class="section">
+    <button class="section-header" type="button" aria-expanded="false" onclick="toggleSection(this)">
+      <span>3. How Information Is Used</span><span class="arrow">⌄</span>
     </button>
     <div class="section-content"><div class="section-inner">
-      <ul>
-        <li>Deliver, maintain, and improve game stability and performance</li>
-        <li>Save your progress, unlocked themes, and audio preferences locally on your device</li>
-        <li>Display and measure advertisements, and personalize ads only where permitted by law and user consent</li>
-        <li>Detect crashes, prevent fraud or invalid traffic, and comply with legal obligations</li>
-      </ul>
-      <p><strong>We do not sell your personal information.</strong></p>
+      <p>Information may be used by the game and its service providers to support gameplay, save preferences, display and measure ads, improve performance, diagnose issues, and prevent fraud. We do not sell your personal information.</p>
     </div></div>
   </div>
 
-  <!-- 5 -->
-  <div class="section open">
-    <button class="section-header" onclick="toggleSection(this)">
-      <span>5. Local Storage, Game Data &amp; Data Deletion</span>
-      <span class="arrow">⌄</span>
+  <div class="section">
+    <button class="section-header" type="button" aria-expanded="false" onclick="toggleSection(this)">
+      <span>4. Game Data and Deletion</span><span class="arrow">⌄</span>
     </button>
     <div class="section-content"><div class="section-inner">
-      <p>Your level progress, completed stages, daily challenge records, selected themes, hints, erasers, and sound/vibration settings are stored locally on your device.</p>
-      <p><strong>How to Delete Your Data:</strong> Because we do not maintain user accounts or remote game databases, you can permanently delete all local game data at any time by going to <strong>Settings → Reset Progress</strong> inside the game, clearing app storage in your device settings, or uninstalling the app.</p>
+      <p>Game progress, completed levels, daily challenge records, themes, hints, and sound settings are stored locally on your device. You can delete this data through <strong>Settings → Reset Progress</strong>, by clearing the app's storage, or by uninstalling the game.</p>
     </div></div>
   </div>
 
-  <!-- 6 -->
-  <div class="section open">
-    <button class="section-header" onclick="toggleSection(this)">
-      <span>6. Third-Party Services</span>
-      <span class="arrow">⌄</span>
+  <div class="section">
+    <button class="section-header" type="button" aria-expanded="false" onclick="toggleSection(this)">
+      <span>5. Third-Party Services and Your Choices</span><span class="arrow">⌄</span>
     </button>
     <div class="section-content"><div class="section-inner">
-      <p>Our app uses the following third-party service, which operates under its own privacy policy:</p>
-      <ul>
-        <li><strong>Google AdMob / Google Play Services</strong> — Advertising, measurement, and fraud prevention (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>)</li>
-      </ul>
+      <p>Google AdMob and Google Play services may process information under their own privacy terms. You can manage available advertising preferences through your Android device settings and <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google My Ad Center</a>. Where required, consent choices will be presented in the app.</p>
     </div></div>
   </div>
 
-  <!-- 7 -->
-  <div class="section open">
-    <button class="section-header" onclick="toggleSection(this)">
-      <span>7. Your Ad, Consent &amp; Privacy Choices</span>
-      <span class="arrow">⌄</span>
+  <div class="section">
+    <button class="section-header" type="button" aria-expanded="false" onclick="toggleSection(this)">
+      <span>6. Children's Privacy</span><span class="arrow">⌄</span>
     </button>
     <div class="section-content"><div class="section-inner">
-      <ul>
-        <li>Reset or delete your Advertising ID at any time in your Android device's <strong>Settings → Privacy → Ads</strong></li>
-        <li>Opt out of personalized advertising where supported by your OS</li>
-        <li>Manage Google ad preferences via <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google My Ad Center</a></li>
-        <li>Where required by regional laws (such as GDPR/EEA or US state privacy laws), consent prompts allow you to choose your ad personalization preferences</li>
-      </ul>
+      <p>We do not knowingly ask children to provide personal information through the game. Advertising and data practices are subject to the app's Google Play audience settings and applicable laws. Parents or guardians may contact us with privacy concerns.</p>
     </div></div>
   </div>
 
-  <!-- 8 -->
-  <div class="section open">
-    <button class="section-header" onclick="toggleSection(this)">
-      <span>8. Data Sharing</span>
-      <span class="arrow">⌄</span>
+  <div class="section">
+    <button class="section-header" type="button" aria-expanded="false" onclick="toggleSection(this)">
+      <span>7. Security and Policy Updates</span><span class="arrow">⌄</span>
     </button>
     <div class="section-content"><div class="section-inner">
-      <p>We do not sell, rent, or trade personal data. Limited technical data may be shared with or processed by third-party service providers (such as Google AdMob) strictly to serve ads, diagnose crashes, prevent fraud, or satisfy legal requirements.</p>
+      <p>Local game data remains on your device until you delete it. Third-party providers manage information they process under their own policies. We may update this policy when the game or applicable requirements change; the latest version will be posted on this page.</p>
     </div></div>
   </div>
 
-  <!-- 9 -->
-  <div class="section open">
-    <button class="section-header" onclick="toggleSection(this)">
-      <span>9. Children's Privacy &amp; Families Policy</span>
-      <span class="arrow">⌄</span>
+  <div class="section">
+    <button class="section-header" type="button" aria-expanded="false" onclick="toggleSection(this)">
+      <span>8. Contact Us</span><span class="arrow">⌄</span>
     </button>
     <div class="section-content"><div class="section-inner">
-      <p><strong>Arrow Puzzle : TJ Games</strong> is a family-friendly puzzle game designed to be safe and enjoyable for <strong>all ages (recommended for ages 9 and above)</strong>.</p>
-      <p>We do not knowingly collect, request, or store personal information from children. Where applicable, advertising shown in the app follows age-appropriate guidelines, parental consent requirements, and Google Play's Families Policy. If you are a parent or guardian and believe your child has provided personal information, please contact us using the email below so we can promptly take appropriate action.</p>
-    </div></div>
-  </div>
-
-  <!-- 10 -->
-  <div class="section open">
-    <button class="section-header" onclick="toggleSection(this)">
-      <span>10. Data Retention &amp; Security</span>
-      <span class="arrow">⌄</span>
-    </button>
-    <div class="section-content"><div class="section-inner">
-      <p>Local game data stays on your device until you reset or uninstall the game. Data processed by third-party advertising providers is retained according to their own retention policies. We take reasonable measures to protect app integrity, though no digital platform can guarantee 100% security.</p>
-    </div></div>
-  </div>
-
-  <!-- 11 -->
-  <div class="section open">
-    <button class="section-header" onclick="toggleSection(this)">
-      <span>11. Your Privacy Rights</span>
-      <span class="arrow">⌄</span>
-    </button>
-    <div class="section-content"><div class="section-inner">
-      <p>Depending on your region (including India's DPDP Act, GDPR, or CCPA/CPRA), you may have the right to request access to, correction of, or deletion of personal data, withdraw consent, or raise a concern with a relevant data protection authority.</p>
-    </div></div>
-  </div>
-
-  <!-- 12 -->
-  <div class="section open">
-    <button class="section-header" onclick="toggleSection(this)">
-      <span>12. International Data Processing</span>
-      <span class="arrow">⌄</span>
-    </button>
-    <div class="section-content"><div class="section-inner">
-      <p>Third-party service providers may process information on servers located outside your country, subject to their respective privacy policies and applicable data protection laws.</p>
-    </div></div>
-  </div>
-
-  <!-- 13 -->
-  <div class="section open">
-    <button class="section-header" onclick="toggleSection(this)">
-      <span>13. Changes to This Policy</span>
-      <span class="arrow">⌄</span>
-    </button>
-    <div class="section-content"><div class="section-inner">
-      <p>We may update this Privacy Policy periodically to reflect changes in game features, ad services, or legal requirements. Revisions will be posted here with an updated "Last Updated" date.</p>
-    </div></div>
-  </div>
-
-  <!-- 14 -->
-  <div class="section open">
-    <button class="section-header" onclick="toggleSection(this)">
-      <span>14. Contact &amp; Grievance</span>
-      <span class="arrow">⌄</span>
-    </button>
-    <div class="section-content"><div class="section-inner">
-      <p>For questions, privacy requests, data inquiries, or grievances, please reach out to us:</p>
-      <h3>Developer</h3>
-      <p>Tomar Ji Games</p>
-      <h3>Support &amp; Grievance Email</h3>
-      <p><a href="mailto:tomarji1904@gmail.com">tomarji1904@gmail.com</a></p>
+      <p>For privacy questions or support, contact:</p>
+      <p><strong>Tomar Ji Games</strong><br />
+      <a class="support-email" href="mailto:tomarji1904L@gmail.com">tomarji1904@gmail.com</a></p>
     </div></div>
   </div>
 
@@ -598,26 +654,34 @@
   <footer class="footer">
     <div class="footer-line"></div>
     <div class="footer-game">Arrow Puzzle : TJ Games</div>
-    <div class="footer-tagline">A little puzzle, a little fun ✨</div>
-    <div class="footer-credit">Made with <span class="heart">♥</span> by</div>
+    <div class="footer-tagline">A thoughtful challenge. A rewarding experience.</div>
+    <div class="footer-credit">Created with <span class="heart">♥</span> by</div>
     <div class="footer-developer">Tomar Ji Games</div>
     <div class="footer-copyright">© 2026 Tomar Ji Games. All Rights Reserved.</div>
   </footer>
 </div>
 
-<button class="top-btn" id="topButton" onclick="scrollToTop()" aria-label="Back to top">↑</button>
+<button class="top-btn" type="button" id="topButton" onclick="scrollToTop()" aria-label="Back to top">↑</button>
 
 <script>
   function toggleSection(button) {
-    button.parentElement.classList.toggle("open");
+    const section = button.parentElement;
+    const isOpen = section.classList.toggle("open");
+    button.setAttribute("aria-expanded", String(isOpen));
   }
 
   function openAll() {
-    document.querySelectorAll(".section").forEach((s) => s.classList.add("open"));
+    document.querySelectorAll(".section").forEach((section) => {
+      section.classList.add("open");
+      section.querySelector(".section-header")?.setAttribute("aria-expanded", "true");
+    });
   }
 
   function closeAll() {
-    document.querySelectorAll(".section").forEach((s) => s.classList.remove("open"));
+    document.querySelectorAll(".section").forEach((section) => {
+      section.classList.remove("open");
+      section.querySelector(".section-header")?.setAttribute("aria-expanded", "false");
+    });
   }
 
   function scrollToTop() {
