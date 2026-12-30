@@ -1,539 +1,539 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="theme-color" content="#0b1120" />
-<title>Privacy Policy | Arrow Puzzle : TJ Games</title>
-<style>
-  :root {
-    --bg: #0b1120;
-    --card: #121c2e;
-    --card-hover: #18253c;
-    --text: #eef2ff;
-    --muted: #a6b4cc;
-    --accent: #60a5fa;
-    --gold: #fcd34d;
-    --border: rgba(148, 163, 184, 0.16);
-  }
-
-  * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-  }
-
-  html {
-    scroll-behavior: smooth;
-  }
-
-  body {
-    background: radial-gradient(circle at 50% 0%, #172542 0%, #0b1120 48%);
-    color: var(--text);
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Inter, sans-serif;
-    line-height: 1.65;
-    padding: 16px;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  .container {
-    max-width: 780px;
-    margin: 0 auto;
-    padding-bottom: 24px;
-  }
-
-  /* ---------- CLOSE BUTTON ---------- */
-  .close-btn {
-    position: absolute;
-    top: 12px;
-    right: 12px;
-    width: 38px;
-    height: 38px;
-    border-radius: 50%;
-    border: 1px solid rgba(255, 255, 255, 0.18);
-    background: rgba(24, 37, 60, 0.92);
-    backdrop-filter: blur(8px);
-    color: #ffffff;
-    font-size: 18px;
-    font-weight: 700;
-    cursor: pointer;
-    z-index: 9999;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
-    transition: background 0.2s ease, transform 0.2s ease;
-  }
-
-  .close-btn:hover {
-    background: #dc2626;
-    transform: scale(1.06);
-  }
-
-  /* ---------- COMPACT PROFESSIONAL HEADER ---------- */
-  .header {
-    position: relative;
-    text-align: center;
-    padding: 58px 20px 22px;
-    background:
-      radial-gradient(circle at top, rgba(96, 165, 250, 0.18), transparent 72%),
-      linear-gradient(145deg, #16233a, #0e1728);
-    border: 1px solid rgba(96, 165, 250, 0.25);
-    border-radius: 20px;
-    margin-bottom: 18px;
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.32);
-  }
-
-  .devotional {
-    color: var(--gold);
-    font-size: 15px;
-    font-weight: 800;
-    letter-spacing: 2.5px;
-    margin-bottom: 10px;
-  }
-
-  .header-brand-row {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    margin-bottom: 4px;
-  }
-
-  .game-title {
-    font-size: clamp(24px, 5vw, 34px);
-    font-weight: 900;
-    letter-spacing: -0.4px;
-    background: linear-gradient(90deg, #ffffff 0%, #93c5fd 55%, #ffffff 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-  }
-
-  .brand-name {
-    color: var(--accent);
-    font-weight: 800;
-    font-size: 12px;
-    letter-spacing: 2.8px;
-    text-transform: uppercase;
-    margin-bottom: 12px;
-  }
-
-  .header-meta-row {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 10px;
-  }
-
-  .subtitle {
-    display: inline-block;
-    color: var(--gold);
-    background: rgba(252, 211, 77, 0.1);
-    border: 1px solid rgba(252, 211, 77, 0.3);
-    padding: 4px 14px;
-    border-radius: 999px;
-    font-size: 12.5px;
-    font-weight: 700;
-  }
-
-  .date {
-    color: #94a3b8;
-    font-size: 12px;
-    font-weight: 500;
-  }
-
-  /* ---------- INTRO NOTICE ---------- */
-  .notice {
-    background: rgba(30, 58, 95, 0.42);
-    border: 1px solid rgba(96, 165, 250, 0.2);
-    border-left: 3.5px solid var(--accent);
-    border-radius: 12px;
-    padding: 14px 16px;
-    margin-bottom: 16px;
-    color: #dbeafe;
-    font-size: 13.5px;
-    line-height: 1.6;
-  }
-
-  /* ---------- ACTION BUTTONS ---------- */
-  .actions {
-    display: flex;
-    gap: 8px;
-    margin-bottom: 16px;
-  }
-
-  .btn {
-    flex: 1;
-    border: 1px solid var(--border);
-    background: var(--card);
-    color: var(--text);
-    padding: 9px 14px;
-    border-radius: 10px;
-    cursor: pointer;
-    font-size: 13px;
-    font-weight: 600;
-    transition: background 0.2s ease, border-color 0.2s ease;
-  }
-
-  .btn:hover {
-    background: var(--card-hover);
-    border-color: var(--accent);
-  }
-
-  /* ---------- ACCORDION SECTIONS ---------- */
-  .section {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    margin-bottom: 10px;
-    overflow: hidden;
-    transition: border-color 0.2s ease;
-  }
-
-  .section:hover {
-    border-color: rgba(96, 165, 250, 0.35);
-  }
-
-  .section-header {
-    width: 100%;
-    text-align: left;
-    background: transparent;
-    border: none;
-    color: var(--text);
-    padding: 14px 16px;
-    cursor: pointer;
-    font-size: 14.5px;
-    font-weight: 700;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 12px;
-  }
-
-  .section-header:hover {
-    background: var(--card-hover);
-  }
-
-  .arrow {
-    color: var(--accent);
-    font-size: 18px;
-    transition: transform 0.22s ease;
-    flex-shrink: 0;
-  }
-
-  .section.open .arrow {
-    transform: rotate(180deg);
-  }
-
-  .section-content {
-    display: grid;
-    grid-template-rows: 0fr;
-    transition: grid-template-rows 0.24s ease;
-  }
-
-  .section.open .section-content {
-    grid-template-rows: 1fr;
-  }
-
-  .section-inner {
-    overflow: hidden;
-    padding: 0 16px;
-    color: var(--muted);
-    font-size: 14px;
-  }
-
-  .section.open .section-inner {
-    padding-bottom: 16px;
-  }
-
-  .section-content h3 {
-    color: #e2e8f0;
-    font-size: 14px;
-    font-weight: 700;
-    margin: 14px 0 6px;
-  }
-
-  .section-content p {
-    margin-bottom: 10px;
-  }
-
-  .policy-links {
-    padding-left: 20px;
-    margin: 8px 0 12px;
-  }
-
-  .policy-links li {
-    margin: 5px 0;
-  }
-
-  .policy-links a {
-    color: var(--accent);
-    text-decoration: none;
-  }
-
-  .policy-links a:hover {
-    text-decoration: underline;
-  }
-
-  .section-content ul {
-    padding-left: 20px;
-    margin: 8px 0 12px;
-  }
-
-  .section-content li {
-    margin-bottom: 5px;
-  }
-
-  .section-content a {
-    color: var(--accent);
-    text-decoration: none;
-    word-break: break-word;
-  }
-
-  .section-content a:hover {
-    text-decoration: underline;
-  }
-
-  /* ---------- FOOTER ---------- */
-  .footer {
-    text-align: center;
-    padding: 28px 14px 18px;
-    margin-top: 18px;
-    color: var(--muted);
-  }
-
-  .footer-line {
-    width: 60px;
-    height: 3px;
-    margin: 0 auto 18px;
-    border-radius: 999px;
-    background: linear-gradient(90deg, var(--accent), var(--gold));
-  }
-
-  .footer-game {
-    color: #f8fafc;
-    font-size: 17px;
-    font-weight: 800;
-    margin-bottom: 3px;
-  }
-
-  .footer-tagline {
-    font-size: 12.5px;
-    margin-bottom: 16px;
-    color: #94a3b8;
-  }
-
-  .footer-credit {
-    font-size: 13px;
-    color: #cbd5e1;
-  }
-
-  .heart {
-    color: #fb7185;
-  }
-
-  .footer-developer {
-    font-size: 18px;
-    font-weight: 900;
-    letter-spacing: 0.6px;
-    margin: 4px 0 10px;
-    background: linear-gradient(90deg, var(--gold), #ffffff, var(--accent));
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-  }
-
-  .support-email { color: #7dd3fc; text-decoration: underline; text-decoration-color: rgba(125, 211, 252, 0.55); text-underline-offset: 3px; overflow-wrap: anywhere; }
-  .support-email:hover { color: #fcd34d; }
-
-  .footer-copyright {
-    font-size: 11.5px;
-    color: #64748b;
-  }
-
-  /* ---------- BACK TO TOP ---------- */
-  .top-btn {
-    position: fixed;
-    bottom: 18px;
-    right: 18px;
-    width: 42px;
-    height: 42px;
-    border: 1px solid rgba(255, 255, 255, 0.25);
-    border-radius: 50%;
-    background: var(--accent);
-    color: #07111f;
-    font-size: 20px;
-    font-weight: 900;
-    cursor: pointer;
-    display: none;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
-    z-index: 100;
-  }
-
-  .top-btn.show {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  @media (max-width: 600px) {
-    body { padding: 12px; }
-    .header { padding: 52px 14px 18px; border-radius: 16px; }
-    .close-btn { width: 34px; height: 34px; top: 10px; right: 10px; font-size: 16px; }
-    .section-header { padding: 13px 14px; font-size: 14px; }
-    .section-inner { padding: 0 14px; font-size: 13.5px; }
-  }
-
-  /* ---------- COLORFUL, POLISHED FINISH ---------- */
-  :root {
-    --accent: #7dd3fc;
-    --gold: #fbbf24;
-    --border: rgba(148, 163, 184, 0.22);
-  }
-
-  body {
-    background:
-      radial-gradient(ellipse at 8% 8%, rgba(59, 130, 246, 0.24), transparent 34%),
-      radial-gradient(ellipse at 92% 22%, rgba(168, 85, 247, 0.19), transparent 32%),
-      radial-gradient(ellipse at 50% 78%, rgba(20, 184, 166, 0.12), transparent 38%),
-      linear-gradient(145deg, #080f20 0%, #11152c 48%, #0b1728 100%);
-    background-attachment: fixed;
-  }
-
-  .header {
-    position: relative;
-    background:
-      radial-gradient(circle at 12% 0%, rgba(34, 211, 238, 0.22), transparent 42%),
-      radial-gradient(circle at 100% 100%, rgba(168, 85, 247, 0.22), transparent 48%),
-      linear-gradient(135deg, #172b50, #241d46 58%, #102b3b);
-    border: 1px solid rgba(125, 211, 252, 0.36);
-    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35), 0 0 28px rgba(59, 130, 246, 0.10);
-  }
-
-  .devotional {
-    background: linear-gradient(90deg, #fbbf24, #fde68a, #fb7185);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-  }
-
-  .game-title {
-    background: linear-gradient(90deg, #ffffff 0%, #7dd3fc 35%, #c4b5fd 70%, #ffffff 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-  }
-
-  .brand-name {
-    color: #67e8f9;
-  }
-
-  .subtitle {
-    color: #fde68a;
-    background: linear-gradient(100deg, rgba(245, 158, 11, 0.16), rgba(236, 72, 153, 0.12));
-    border-color: rgba(251, 191, 36, 0.38);
-  }
-
-  .notice {
-    background: linear-gradient(110deg, rgba(14, 116, 144, 0.22), rgba(79, 70, 229, 0.18), rgba(147, 51, 234, 0.13));
-    border: 1px solid rgba(103, 232, 249, 0.25);
-    border-left: 4px solid #22d3ee;
-    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.16);
-  }
-
-  .btn {
-    background: linear-gradient(135deg, rgba(30, 64, 110, 0.88), rgba(55, 48, 110, 0.88));
-    border-color: rgba(129, 140, 248, 0.30);
-  }
-
-  .btn:hover {
-    background: linear-gradient(135deg, rgba(8, 145, 178, 0.40), rgba(124, 58, 237, 0.35));
-    border-color: #67e8f9;
-    transform: translateY(-1px);
-  }
-
-  .section {
-    background: linear-gradient(115deg, rgba(20, 31, 54, 0.98), rgba(24, 28, 58, 0.96));
-    border-color: rgba(148, 163, 184, 0.19);
-    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.14);
-  }
-
-  .section:nth-child(4n) { border-left: 3px solid #38bdf8; }
-  .section:nth-child(4n + 1) { border-left: 3px solid #a78bfa; }
-  .section:nth-child(4n + 2) { border-left: 3px solid #2dd4bf; }
-  .section:nth-child(4n + 3) { border-left: 3px solid #fbbf24; }
-
-  .section:hover {
-    border-top-color: rgba(125, 211, 252, 0.42);
-    border-right-color: rgba(125, 211, 252, 0.42);
-    border-bottom-color: rgba(125, 211, 252, 0.42);
-    box-shadow: 0 9px 24px rgba(0, 0, 0, 0.22), 0 0 16px rgba(59, 130, 246, 0.08);
-  }
-
-  .section-header:hover {
-    background: linear-gradient(90deg, rgba(14, 165, 233, 0.10), rgba(139, 92, 246, 0.10));
-  }
-
-  .arrow { color: #67e8f9; }
-
-  .section-content a {
-    color: #7dd3fc;
-    text-decoration: underline;
-    text-decoration-color: rgba(125, 211, 252, 0.35);
-    text-underline-offset: 3px;
-  }
-
-  .footer-line {
-    width: 92px;
-    height: 4px;
-    background: linear-gradient(90deg, #22d3ee, #818cf8, #f472b6, #fbbf24);
-  }
-
-  .footer-game {
-    background: linear-gradient(90deg, #ffffff, #7dd3fc, #c4b5fd);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-  }
-
-  .footer-developer {
-    background: linear-gradient(90deg, #fbbf24, #f9a8d4, #7dd3fc);
-    -webkit-background-clip: text;
-    background-clip: text;
-  }
-
-  .top-btn {
-    background: linear-gradient(135deg, #67e8f9, #a78bfa);
-    color: #10152b;
-    border-color: rgba(255, 255, 255, 0.42);
-  }
-
-  .close-btn {
-    background: linear-gradient(135deg, rgba(30, 64, 110, 0.96), rgba(91, 33, 182, 0.92));
-    border-color: rgba(125, 211, 252, 0.32);
-  }
-
-  .date {
-    line-height: 1.5;
-  }
-
-  @media (max-width: 600px) {
-    .header-meta-row { gap: 8px; }
-    .date { display: block; width: 100%; }
-    .actions { gap: 7px; }
-    .btn { padding: 10px 8px; }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after {
-      scroll-behavior: auto !important;
-      transition-duration: 0.01ms !important;
-      animation-duration: 0.01ms !important;
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b1120" />
+  <title>Privacy Policy | Arrow Puzzle : TJ Games</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #121c2e;
+      --card-hover: #18253c;
+      --text: #eef2ff;
+      --muted: #a6b4cc;
+      --accent: #60a5fa;
+      --gold: #fcd34d;
+      --border: rgba(148, 163, 184, 0.16);
     }
-  }
 
-</style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: radial-gradient(circle at 50% 0%, #172542 0%, #0b1120 48%);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.65;
+      padding: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding-bottom: 24px;
+    }
+
+    /* ---------- CLOSE BUTTON ---------- */
+    .close-btn {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(24, 37, 60, 0.92);
+      backdrop-filter: blur(8px);
+      color: #ffffff;
+      font-size: 18px;
+      font-weight: 700;
+      cursor: pointer;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .close-btn:hover {
+      background: #dc2626;
+      transform: scale(1.06);
+    }
+
+    /* ---------- COMPACT PROFESSIONAL HEADER ---------- */
+    .header {
+      position: relative;
+      text-align: center;
+      padding: 58px 20px 22px;
+      background:
+        radial-gradient(circle at top, rgba(96, 165, 250, 0.18), transparent 72%),
+        linear-gradient(145deg, #16233a, #0e1728);
+      border: 1px solid rgba(96, 165, 250, 0.25);
+      border-radius: 20px;
+      margin-bottom: 18px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.32);
+    }
+
+    .devotional {
+      color: var(--gold);
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 2.5px;
+      margin-bottom: 10px;
+    }
+
+    .header-brand-row {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 4px;
+    }
+
+    .game-title {
+      font-size: clamp(24px, 5vw, 34px);
+      font-weight: 900;
+      letter-spacing: -0.4px;
+      background: linear-gradient(90deg, #ffffff 0%, #93c5fd 55%, #ffffff 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .brand-name {
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: 2.8px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .header-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .subtitle {
+      display: inline-block;
+      color: var(--gold);
+      background: rgba(252, 211, 77, 0.1);
+      border: 1px solid rgba(252, 211, 77, 0.3);
+      padding: 4px 14px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
+    .date {
+      color: #94a3b8;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    /* ---------- INTRO NOTICE ---------- */
+    .notice {
+      background: rgba(30, 58, 95, 0.42);
+      border: 1px solid rgba(96, 165, 250, 0.2);
+      border-left: 3.5px solid var(--accent);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      color: #dbeafe;
+      font-size: 13.5px;
+      line-height: 1.6;
+    }
+
+    /* ---------- ACTION BUTTONS ---------- */
+    .actions {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .btn {
+      flex: 1;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 9px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn:hover {
+      background: var(--card-hover);
+      border-color: var(--accent);
+    }
+
+    /* ---------- ACCORDION SECTIONS ---------- */
+    .section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 10px;
+      overflow: hidden;
+      transition: border-color 0.2s ease;
+    }
+
+    .section:hover {
+      border-color: rgba(96, 165, 250, 0.35);
+    }
+
+    .section-header {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: none;
+      color: var(--text);
+      padding: 14px 16px;
+      cursor: pointer;
+      font-size: 14.5px;
+      font-weight: 700;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .section-header:hover {
+      background: var(--card-hover);
+    }
+
+    .arrow {
+      color: var(--accent);
+      font-size: 18px;
+      transition: transform 0.22s ease;
+      flex-shrink: 0;
+    }
+
+    .section.open .arrow {
+      transform: rotate(180deg);
+    }
+
+    .section-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.24s ease;
+    }
+
+    .section.open .section-content {
+      grid-template-rows: 1fr;
+    }
+
+    .section-inner {
+      overflow: hidden;
+      padding: 0 16px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .section.open .section-inner {
+      padding-bottom: 16px;
+    }
+
+    .section-content h3 {
+      color: #e2e8f0;
+      font-size: 14px;
+      font-weight: 700;
+      margin: 14px 0 6px;
+    }
+
+    .section-content p {
+      margin-bottom: 10px;
+    }
+
+    .policy-links {
+      padding-left: 20px;
+      margin: 8px 0 12px;
+    }
+
+    .policy-links li {
+      margin: 5px 0;
+    }
+
+    .policy-links a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .policy-links a:hover {
+      text-decoration: underline;
+    }
+
+    .section-content ul {
+      padding-left: 20px;
+      margin: 8px 0 12px;
+    }
+
+    .section-content li {
+      margin-bottom: 5px;
+    }
+
+    .section-content a {
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    .section-content a:hover {
+      text-decoration: underline;
+    }
+
+    /* ---------- FOOTER ---------- */
+    .footer {
+      text-align: center;
+      padding: 28px 14px 18px;
+      margin-top: 18px;
+      color: var(--muted);
+    }
+
+    .footer-line {
+      width: 60px;
+      height: 3px;
+      margin: 0 auto 18px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--accent), var(--gold));
+    }
+
+    .footer-game {
+      color: #f8fafc;
+      font-size: 17px;
+      font-weight: 800;
+      margin-bottom: 3px;
+    }
+
+    .footer-tagline {
+      font-size: 12.5px;
+      margin-bottom: 16px;
+      color: #94a3b8;
+    }
+
+    .footer-credit {
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+
+    .heart {
+      color: #fb7185;
+    }
+
+    .footer-developer {
+      font-size: 18px;
+      font-weight: 900;
+      letter-spacing: 0.6px;
+      margin: 4px 0 10px;
+      background: linear-gradient(90deg, var(--gold), #ffffff, var(--accent));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .support-email { color: #7dd3fc; text-decoration: underline; text-decoration-color: rgba(125, 211, 252, 0.55); text-underline-offset: 3px; overflow-wrap: anywhere; }
+    .support-email:hover { color: #fcd34d; }
+
+    .footer-copyright {
+      font-size: 11.5px;
+      color: #64748b;
+    }
+
+    /* ---------- BACK TO TOP ---------- */
+    .top-btn {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      width: 42px;
+      height: 42px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 50%;
+      background: var(--accent);
+      color: #07111f;
+      font-size: 20px;
+      font-weight: 900;
+      cursor: pointer;
+      display: none;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+      z-index: 100;
+    }
+
+    .top-btn.show {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    @media (max-width: 600px) {
+      body { padding: 12px; }
+      .header { padding: 52px 14px 18px; border-radius: 16px; }
+      .close-btn { width: 34px; height: 34px; top: 10px; right: 10px; font-size: 16px; }
+      .section-header { padding: 13px 14px; font-size: 14px; }
+      .section-inner { padding: 0 14px; font-size: 13.5px; }
+    }
+
+    /* ---------- COLORFUL, POLISHED FINISH ---------- */
+    :root {
+      --accent: #7dd3fc;
+      --gold: #fbbf24;
+      --border: rgba(148, 163, 184, 0.22);
+    }
+
+    body {
+      background:
+        radial-gradient(ellipse at 8% 8%, rgba(59, 130, 246, 0.24), transparent 34%),
+        radial-gradient(ellipse at 92% 22%, rgba(168, 85, 247, 0.19), transparent 32%),
+        radial-gradient(ellipse at 50% 78%, rgba(20, 184, 166, 0.12), transparent 38%),
+        linear-gradient(145deg, #080f20 0%, #11152c 48%, #0b1728 100%);
+      background-attachment: fixed;
+    }
+
+    .header {
+      position: relative;
+      background:
+        radial-gradient(circle at 12% 0%, rgba(34, 211, 238, 0.22), transparent 42%),
+        radial-gradient(circle at 100% 100%, rgba(168, 85, 247, 0.22), transparent 48%),
+        linear-gradient(135deg, #172b50, #241d46 58%, #102b3b);
+      border: 1px solid rgba(125, 211, 252, 0.36);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35), 0 0 28px rgba(59, 130, 246, 0.10);
+    }
+
+    .devotional {
+      background: linear-gradient(90deg, #fbbf24, #fde68a, #fb7185);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .game-title {
+      background: linear-gradient(90deg, #ffffff 0%, #7dd3fc 35%, #c4b5fd 70%, #ffffff 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+    }
+
+    .brand-name {
+      color: #67e8f9;
+    }
+
+    .subtitle {
+      color: #fde68a;
+      background: linear-gradient(100deg, rgba(245, 158, 11, 0.16), rgba(236, 72, 153, 0.12));
+      border-color: rgba(251, 191, 36, 0.38);
+    }
+
+    .notice {
+      background: linear-gradient(110deg, rgba(14, 116, 144, 0.22), rgba(79, 70, 229, 0.18), rgba(147, 51, 234, 0.13));
+      border: 1px solid rgba(103, 232, 249, 0.25);
+      border-left: 4px solid #22d3ee;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.16);
+    }
+
+    .btn {
+      background: linear-gradient(135deg, rgba(30, 64, 110, 0.88), rgba(55, 48, 110, 0.88));
+      border-color: rgba(129, 140, 248, 0.30);
+    }
+
+    .btn:hover {
+      background: linear-gradient(135deg, rgba(8, 145, 178, 0.40), rgba(124, 58, 237, 0.35));
+      border-color: #67e8f9;
+      transform: translateY(-1px);
+    }
+
+    .section {
+      background: linear-gradient(115deg, rgba(20, 31, 54, 0.98), rgba(24, 28, 58, 0.96));
+      border-color: rgba(148, 163, 184, 0.19);
+      box-shadow: 0 7px 18px rgba(0, 0, 0, 0.14);
+    }
+
+    .section:nth-child(4n) { border-left: 3px solid #38bdf8; }
+    .section:nth-child(4n + 1) { border-left: 3px solid #a78bfa; }
+    .section:nth-child(4n + 2) { border-left: 3px solid #2dd4bf; }
+    .section:nth-child(4n + 3) { border-left: 3px solid #fbbf24; }
+
+    .section:hover {
+      border-top-color: rgba(125, 211, 252, 0.42);
+      border-right-color: rgba(125, 211, 252, 0.42);
+      border-bottom-color: rgba(125, 211, 252, 0.42);
+      box-shadow: 0 9px 24px rgba(0, 0, 0, 0.22), 0 0 16px rgba(59, 130, 246, 0.08);
+    }
+
+    .section-header:hover {
+      background: linear-gradient(90deg, rgba(14, 165, 233, 0.10), rgba(139, 92, 246, 0.10));
+    }
+
+    .arrow { color: #67e8f9; }
+
+    .section-content a {
+      color: #7dd3fc;
+      text-decoration: underline;
+      text-decoration-color: rgba(125, 211, 252, 0.35);
+      text-underline-offset: 3px;
+    }
+
+    .footer-line {
+      width: 92px;
+      height: 4px;
+      background: linear-gradient(90deg, #22d3ee, #818cf8, #f472b6, #fbbf24);
+    }
+
+    .footer-game {
+      background: linear-gradient(90deg, #ffffff, #7dd3fc, #c4b5fd);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .footer-developer {
+      background: linear-gradient(90deg, #fbbf24, #f9a8d4, #7dd3fc);
+      -webkit-background-clip: text;
+      background-clip: text;
+    }
+
+    .top-btn {
+      background: linear-gradient(135deg, #67e8f9, #a78bfa);
+      color: #10152b;
+      border-color: rgba(255, 255, 255, 0.42);
+    }
+
+    .close-btn {
+      background: linear-gradient(135deg, rgba(30, 64, 110, 0.96), rgba(91, 33, 182, 0.92));
+      border-color: rgba(125, 211, 252, 0.32);
+    }
+
+    .date {
+      line-height: 1.5;
+    }
+
+    @media (max-width: 600px) {
+      .header-meta-row { gap: 8px; }
+      .date { display: block; width: 100%; }
+      .actions { gap: 7px; }
+      .btn { padding: 10px 8px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+
+  </style>
 </head>
 <body>
 
@@ -552,7 +552,7 @@
     <div class="brand-name">TJ Games</div>
     <div class="header-meta-row">
       <span class="subtitle">Privacy Policy</span>
-      <span class="date">Effective Date: December 29, 2026 &nbsp;|&nbsp; Last Updated: December 29, 2026</span>
+      <span class="date">Effective Date: December 30, 2026 &nbsp;|&nbsp; Last Updated: December 30, 2026</span>
     </div>
   </header>
 
@@ -608,7 +608,7 @@
       <span>4. Game Data and Deletion</span><span class="arrow">⌄</span>
     </button>
     <div class="section-content"><div class="section-inner">
-      <p>Game progress, completed levels, daily challenge records, themes, hints, and sound settings are stored locally on your device. You can delete this data through <strong>Settings → Reset Progress</strong>, by clearing the app's storage, or by uninstalling the game.</p>
+      <p>Game progress, unlocked and completed levels, daily challenge completion records, remaining hints and erasers, selected background and arrow themes, and certain game-generation and reward-timer records are stored locally on your device. The sound, vibration, and helper-dot switches are session settings and are not currently saved between app launches. <strong>Settings → Reset Progress</strong> resets the main level progress, hints, erasers, and selected themes. To remove all locally stored app data, including daily challenge and reward-timer records, clear the app's storage in Android settings or uninstall the game.</p>
     </div></div>
   </div>
 
@@ -617,7 +617,7 @@
       <span>5. Third-Party Services and Your Choices</span><span class="arrow">⌄</span>
     </button>
     <div class="section-content"><div class="section-inner">
-      <p>Google AdMob and Google Play services may process information under their own privacy terms. You can manage available advertising preferences through your Android device settings and <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google My Ad Center</a>. Where required, consent choices will be presented in the app.</p>
+      <p>Google AdMob and Google Play services may process information under their own privacy terms. You can manage available advertising preferences through your Android device settings and <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google My Ad Center</a>. The Privacy Policy acknowledgement checkbox in this game is separate from advertising consent and does not itself change ad-personalisation choices. Where applicable, a compliant advertising consent flow must be provided separately.</p>
     </div></div>
   </div>
 
@@ -646,7 +646,7 @@
     <div class="section-content"><div class="section-inner">
       <p>For privacy questions or support, contact:</p>
       <p><strong>Tomar Ji Games</strong><br />
-      <a class="support-email" href="mailto:tomarji1904L@gmail.com">tomarji1904@gmail.com</a></p>
+        <span>tomarji1904@gmail.com</span></p>
     </div></div>
   </div>
 
@@ -689,15 +689,12 @@
   }
 
   function goBack() {
-    if (window.AndroidBridge && typeof window.AndroidBridge.goBackToGame === "function") {
-      window.AndroidBridge.goBackToGame();
+    if (window.PrivacyBridge && typeof window.PrivacyBridge.closePolicy === "function") {
+      window.PrivacyBridge.closePolicy();
       return;
     }
-    if (window.history.length > 1) {
-      window.history.back();
-    } else {
-      window.location.href = "about:blank";
-    }
+    // Browser fallback: return to the previous page when one exists.
+    if (window.history.length > 1) window.history.back();
   }
 
   window.addEventListener("scroll", () => {
